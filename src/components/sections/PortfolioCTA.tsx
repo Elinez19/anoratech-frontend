@@ -3,11 +3,11 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { ArrowRight, Phone, Mail } from 'lucide-react';
-import { CTA_DATA } from '@/lib/constants';
+import Link from 'next/link';
 
 const PortfolioCTA: React.FC = () => {
   return (
-    <section className="py-20 bg-gradient-to-br from-mint-500 to-mint-700">
+    <section className="py-20 bg-gradient-to-b from-mint-500 to-mint-700">
       <div className="container">
         <div className="text-center text-white">
           <motion.h2
@@ -33,19 +33,15 @@ const PortfolioCTA: React.FC = () => {
             transition={{ duration: 0.6, delay: 0.2 }}
             className="flex flex-col sm:flex-row gap-4 justify-center mb-8"
           >
-            <a 
+            <Link 
               href="/contact" 
-              className="btn btn-white text-base px-8 py-3.5 shadow-lg"
+              className="bg-white text-black px-[16px] py-2 rounded-lg shadow-2xl"
             >
               Start Your Project
-              <ArrowRight size={18} className="ml-2" />
-            </a>
-            <a 
-              href="/portfolio" 
-              className="btn btn-outline-white text-base"
-            >
+            </Link>
+            <Link href="/portfolio" className="bg-white text-black px-[12px] py-2 rounded-lg shadow-2xl">
               View More Projects
-            </a>
+            </Link>
           </motion.div>
 
           <motion.div
